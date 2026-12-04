@@ -1,0 +1,86 @@
+[
+  {
+    "scenario": "all_healthy",
+    "naive_acc": 0.9977777777777778,
+    "hold_last_acc": 0.9977777777777778,
+    "sensefusion_acc": 0.9938888888888888,
+    "naive_ece": 0.011439456569664863,
+    "sensefusion_ece": 0.006026666666666698,
+    "naive_conf_when_wrong": 0.19381820436507935,
+    "sensefusion_conf_when_wrong": 0.6356296296296295,
+    "fault_detection": NaN,
+    "false_flag_rate": 0.017592592592592594
+  },
+  {
+    "scenario": "camera_dropout",
+    "naive_acc": 0.9788888888888888,
+    "hold_last_acc": 0.8922222222222222,
+    "sensefusion_acc": 0.98,
+    "naive_ece": 0.026564726631393216,
+    "sensefusion_ece": 0.008528333333333245,
+    "naive_conf_when_wrong": 0.36005530753968257,
+    "sensefusion_conf_when_wrong": 0.7107441077441078,
+    "fault_detection": 1.0,
+    "false_flag_rate": 0.02333333333333333
+  },
+  {
+    "scenario": "microphone_noise",
+    "naive_acc": 0.8577777777777778,
+    "hold_last_acc": 0.8577777777777778,
+    "sensefusion_acc": 0.9622222222222222,
+    "naive_ece": 0.036579152888007074,
+    "sensefusion_ece": 0.012266666666666629,
+    "naive_conf_when_wrong": 0.5393423856559532,
+    "sensefusion_conf_when_wrong": 0.8039312678062679,
+    "fault_detection": 0.9255555555555556,
+    "false_flag_rate": 0.023777777777777776
+  },
+  {
+    "scenario": "vibration_frozen",
+    "naive_acc": 0.7644444444444445,
+    "hold_last_acc": 0.7644444444444445,
+    "sensefusion_acc": 0.9688888888888889,
+    "naive_ece": 0.09426043320105813,
+    "sensefusion_ece": 0.012484444444444473,
+    "naive_conf_when_wrong": 0.6907948074716366,
+    "sensefusion_conf_when_wrong": 0.7305714285714285,
+    "fault_detection": 0.9833333333333333,
+    "false_flag_rate": 0.020666666666666667
+  },
+  {
+    "scenario": "microphone_drift",
+    "naive_acc": 0.24555555555555555,
+    "hold_last_acc": 0.24555555555555555,
+    "sensefusion_acc": 0.9133333333333334,
+    "naive_ece": 0.17099584160052914,
+    "sensefusion_ece": 0.03354499999999994,
+    "naive_conf_when_wrong": 0.5154771121759348,
+    "sensefusion_conf_when_wrong": 0.7865424951267057,
+    "fault_detection": 0.8077777777777778,
+    "false_flag_rate": 0.032
+  },
+  {
+    "scenario": "camera+microphone_dropout",
+    "naive_acc": 0.28,
+    "hold_last_acc": 0.3522222222222222,
+    "sensefusion_acc": 0.9544444444444444,
+    "naive_ece": 0.19235119323192232,
+    "sensefusion_ece": 0.014558333333333347,
+    "naive_conf_when_wrong": 0.548569388355887,
+    "sensefusion_conf_when_wrong": 0.7649283797729618,
+    "fault_detection": 1.0,
+    "false_flag_rate": 0.02638888888888889
+  },
+  {
+    "scenario": "all_sensors_dropout",
+    "naive_acc": 0.02,
+    "hold_last_acc": 0.31555555555555553,
+    "sensefusion_acc": 0.6977777777777777,
+    "naive_ece": 0.32927983079805995,
+    "sensefusion_ece": 0.09572944444444448,
+    "naive_conf_when_wrong": 0.6696598615756225,
+    "sensefusion_conf_when_wrong": 0.5303932469935245,
+    "fault_detection": 1.0,
+    "false_flag_rate": 0.04037037037037037
+  }
+]
